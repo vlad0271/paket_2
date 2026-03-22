@@ -1,0 +1,112 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --cream: #FFFCF8;
+  --beige: #FFF0F5;
+  --gold: #FF5A87;
+  --gold-light: #FFB347;
+  --brown-dark: #1E0A5C;
+  --brown-mid: #7C3AED;
+  --brown-light: #A78BFA;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--brown-dark);
+  overflow-x: hidden;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--cream);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--gold);
+  border-radius: 3px;
+}
+
+/* Utility classes */
+.text-gradient {
+  background: linear-gradient(135deg, #FF5A87 0%, #FF8C42 50%, #FFB347 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.bg-gradient-gold {
+  background: linear-gradient(135deg, #FF5A87 0%, #FFB347 100%);
+}
+
+.btn-primary {
+  @apply inline-flex items-center gap-2 px-8 py-4 bg-brown-dark text-cream font-medium tracking-widest uppercase text-sm rounded-full transition-all duration-300 hover:bg-gold hover:text-brown-dark hover:scale-105 active:scale-95;
+}
+
+.btn-outline {
+  @apply inline-flex items-center gap-2 px-8 py-4 border border-brown-dark text-brown-dark font-medium tracking-widest uppercase text-sm rounded-full transition-all duration-300 hover:bg-brown-dark hover:text-cream hover:scale-105 active:scale-95;
+}
+
+.section-title {
+  @apply font-display text-4xl md:text-5xl lg:text-6xl font-bold leading-tight;
+}
+
+.section-subtitle {
+  @apply text-brown-light text-lg md:text-xl leading-relaxed;
+}
+
+/* Spline canvas */
+canvas {
+  touch-action: none;
+}
+
+/* Card hover */
+.card-hover {
+  @apply transition-all duration-500 hover:-translate-y-2 hover:shadow-2xl;
+}
+
+/* Reveal animation initial state */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+}
+
+/* Horizontal scroll section */
+.horizontal-track {
+  display: flex;
+  flex-wrap: nowrap;
+}
+
+/* Number counters */
+@keyframes countUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Gold shimmer */
+@keyframes shimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+.shimmer {
+  background: linear-gradient(90deg, #FF5A87 0%, #FFB347 30%, #FF8C42 60%, #FF5A87 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shimmer 3s linear infinite;
+}
