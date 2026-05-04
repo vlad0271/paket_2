@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <rect width="32" height="32" rx="8" fill="#1E0A5C"/>
+  <!-- bag body -->
+  <rect x="8" y="14" width="16" height="13" rx="2" fill="#FF5A87"/>
+  <!-- bag top -->
+  <rect x="10" y="12" width="12" height="3" rx="1" fill="#FFB347"/>
+  <!-- handle left -->
+  <path d="M12 12 Q12 7 16 7 Q20 7 20 12" fill="none" stroke="#FFB347" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- ribbon -->
+  <line x1="16" y1="14" x2="16" y2="27" stroke="#1E0A5C" stroke-width="1.2" opacity="0.4"/>
+  <line x1="8" y1="20" x2="24" y2="20" stroke="#1E0A5C" stroke-width="1.2" opacity="0.4"/>
+  <!-- bow -->
+  <ellipse cx="14" cy="20" rx="2.5" ry="1.5" fill="#FFB347" transform="rotate(-20 14 20)"/>
+  <ellipse cx="18" cy="20" rx="2.5" ry="1.5" fill="#FFB347" transform="rotate(20 18 20)"/>
+  <circle cx="16" cy="20" r="1.5" fill="#FF5A87"/>
+</svg>
